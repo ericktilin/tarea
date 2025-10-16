@@ -1,0 +1,22 @@
+body {
+  font-family: Arial;
+  background: #f0f0f0;
+  text-align: center;
+}
+h1 { color: #333; }
+input, button {
+  padding: 8px;
+  margin: 5px;
+}
+li {
+  list-style: none;
+  margin: 5px;
+  padding: 5px;
+  background: white;
+  cursor: pointer;
+  border-radius: 4px;
+}
+.completa {
+  text-decoration: line-through;
+  color: gray;
+}
